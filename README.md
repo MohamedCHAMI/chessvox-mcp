@@ -103,3 +103,5 @@ opening data in sync.
 ## License
 
 MIT — see [LICENSE](./LICENSE).
+
+Built by [Mohamed CHAMI](https://mohamedchami.com/), mobile & full-stack developer ([more projects](https://mohamedchami.com/portfolio/)).
