@@ -1,7 +1,7 @@
 {
   "name": "chessvox-mcp",
   "version": "1.0.0",
-  "description": "MCP server exposing free ChessVox chess tools: Stockfish best move, opening encyclopedia lookup, daily puzzle, and Elo change calculator.",
+  "description": "Free chess MCP server: engine best move, opening encyclopedia lookup, daily puzzle and Elo change calculator for Claude, Cursor and AI agents.",
   "license": "MIT",
   "author": "Mohamed Chami",
   "type": "module",
@@ -30,7 +30,7 @@
     "type": "git",
     "url": "git+https://github.com/MohamedCHAMI/chessvox-mcp.git"
   },
-  "homepage": "https://chessvox.com/developers",
+  "homepage": "https://chessvox.com/blog/chess-mcp-server",
   "bugs": {
     "url": "https://github.com/MohamedCHAMI/chessvox-mcp/issues"
   },
@@ -50,8 +50,8 @@
     "mcp",
     "mcp-server",
     "modelcontextprotocol",
-    "stockfish",
-    "stockfish-api"
+    "chess-mcp",
+    "chess-engine"
   ],
   "mcpName": "io.github.MohamedCHAMI/chessvox"
 }

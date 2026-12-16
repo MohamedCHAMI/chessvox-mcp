@@ -1,4 +1,4 @@
-# chessvox-mcp
+# chessvox-mcp: free chess MCP server
 
 [![chessvox-mcp on Glama](https://glama.ai/mcp/servers/MohamedCHAMI/chessvox-mcp/badge)](https://glama.ai/mcp/servers/MohamedCHAMI/chessvox-mcp)
 
@@ -6,7 +6,7 @@ MCP server exposing four free chess tools from [ChessVox](https://chessvox.com):
 
 | Tool | What it does | Runs |
 |---|---|---|
-| `best_move` | Stockfish 19 best move, PV and evaluation for a FEN | **locally** (WASM build bundled via the `stockfish` package — no account, no network) |
+| `best_move` | Engine best move, PV and evaluation for a FEN | **locally** (bundled WASM chess engine — no account, no network) |
 | `opening_info` | The 50 most-played openings by ECO code or name: main line, starting FEN, plans | locally (bundled data) |
 | `daily_puzzle` | Today's free ChessVox daily puzzle (FEN + solution) | reads `chessvox.com/api/v1/daily-puzzle` (free public API, cached 10 min) |
 | `elo_change` | Rating change for one game — FIDE classic Elo, Chess.com / Lichess Glicko-1 estimates | locally (pure math) |
@@ -20,7 +20,8 @@ ChessVox also runs this server for you at `https://chessvox.com/api/mcp`
 (streamable HTTP, no key). Claude Code:
 `claude mcp add --transport http chessvox https://chessvox.com/api/mcp`.
 Other clients: `{"mcpServers":{"chessvox":{"url":"https://chessvox.com/api/mcp"}}}`.
-Docs and the free REST API: <https://chessvox.com/developers>.
+Full guide: [Chess MCP server for Claude, Cursor and VS Code](https://chessvox.com/blog/chess-mcp-server).
+Free REST API: <https://chessvox.com/developers>.
 
 Use this npm package when you want the engine to run on your own machine
 (deeper searches, depth up to 20, offline openings and Elo).
@@ -60,8 +61,8 @@ CHESSVOX_MCP_PORT=3964 npx chessvox-mcp --http
 
 Returns the best move in UCI and SAN, the principal variation and the
 evaluation in pawns (side to move's point of view). Depth 1–20, default 12.
-The engine is the same Stockfish 19 lite single-threaded WASM build the
-ChessVox analysis board ships, executed locally in this process.
+The engine is the same single-threaded WASM build the ChessVox analysis
+board ships, executed locally in this process.
 
 ### `opening_info`
 

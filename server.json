@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "io.github.MohamedCHAMI/chessvox",
-  "description": "Free chess tools: Stockfish best move, openings, daily puzzle, Elo. Local npx or hosted, no key.",
+  "description": "Free chess MCP server: engine best move, openings, daily puzzle, Elo. Local npx or hosted, no key.",
   "version": "1.0.0",
   "title": "ChessVox",
-  "websiteUrl": "https://chessvox.com/developers",
+  "websiteUrl": "https://chessvox.com/blog/chess-mcp-server",
   "repository": {
     "url": "https://github.com/MohamedCHAMI/chessvox-mcp",
     "source": "github"
