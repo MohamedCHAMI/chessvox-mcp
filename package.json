@@ -1,6 +1,6 @@
 {
   "name": "chessvox-mcp",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Free chess MCP server: engine best move, opening encyclopedia lookup, daily puzzle and Elo change calculator for Claude, Cursor and AI agents.",
   "license": "MIT",
   "author": "Mohamed Chami",

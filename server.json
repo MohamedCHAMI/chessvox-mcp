@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "io.github.MohamedCHAMI/chessvox",
   "description": "Free chess MCP server: engine best move, openings, daily puzzle, Elo. Local npx or hosted, no key.",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "title": "ChessVox",
   "websiteUrl": "https://chessvox.com/blog/chess-mcp-server",
   "repository": {
@@ -14,7 +14,7 @@
     {
       "registryType": "npm",
       "identifier": "chessvox-mcp",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "transport": {
         "type": "stdio"
       },
